@@ -54,6 +54,11 @@ DB_NAME     = os.environ.get("DB_NAME",     "mydb")
 DB_USER     = os.environ.get("DB_USER",     "myuser")
 DB_PASSWORD = os.environ.get("DB_PASSWORD", "")
 
+# ── Analytics / SEO ──────────────────────────────────────────────────────────
+
+GTM_CONTAINER_ID      = os.environ.get("GTM_CONTAINER_ID",      "")
+GSC_VERIFICATION_TOKEN = os.environ.get("GSC_VERIFICATION_TOKEN", "")
+
 # ── TLS / key file paths ─────────────────────────────────────────────────────
 
 SSL_CERT_PATH = os.environ.get("SSL_CERT_PATH", "")
